@@ -1,0 +1,21 @@
+{
+  "name": "react",
+  "version": "18.3.1",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./jsx-runtime": {
+      "types": "./jsx-runtime/index.d.ts",
+      "default": "./jsx-runtime/index.js"
+    },
+    "./jsx-dev-runtime": {
+      "types": "./jsx-dev-runtime/index.d.ts",
+      "default": "./jsx-dev-runtime/index.js"
+    }
+  }
+}
